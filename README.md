@@ -64,6 +64,7 @@ Things worth noticing:
 | Plant | Genome size | Note |
 |---|---|---|
 | *Viscum album* (European mistletoe) | **94.26 Gb** | Largest genome ever sequenced and assembled at chromosome scale (Guinness World Records, Dec 2026), >30× human, ~60 m DNA per cell, genes only ~0.03%; [folder](viscum-album/README.md) |
+| *Tmesipteris truncata* (fork fern, syn. *T. oblanceolata*) | **160.45 Gb** (measured, not assembled) | Future record holder: largest known eukaryotic genome (2024), >50× human, >100 m DNA per cell; [folder](tmesipteris-truncata/README.md) |
 
 ## Folders per genome
 
@@ -85,7 +86,8 @@ best available sequence:
   [Darlingtonia californica](darlingtonia-californica/README.md) ·
   [Utricularia gibba](utricularia-gibba/README.md) ·
   [Drosophyllum lusitanicum](drosophyllum-lusitanicum/README.md)
-- Record holder: [Viscum album](viscum-album/README.md)
+- Record holders: [Viscum album](viscum-album/README.md) ·
+  [Tmesipteris truncata](tmesipteris-truncata/README.md) (future)
 
 ## How to use this atlas
 
