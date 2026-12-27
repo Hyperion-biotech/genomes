@@ -61,6 +61,8 @@ Things worth noticing:
 
 ## Record holder
 
+![Genome sizes on a logarithmic scale, from Utricularia gibba (82 Mb) to Tmesipteris truncata (160.45 Gb)](assets/genome-scale.png)
+
 | Plant | Genome size | Note |
 |---|---|---|
 | *Viscum album* (European mistletoe) | **94.26 Gb** | Largest genome ever sequenced and assembled at chromosome scale (Guinness World Records, Dec 2026), >30× human, ~60 m DNA per cell, genes only ~0.03%; [folder](viscum-album/README.md) |
