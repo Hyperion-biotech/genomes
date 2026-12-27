@@ -1,2 +1,70 @@
-# genomes
-Atlas of model and carnivorous-plant genomes with size, gene counts and resources
+![Genomes banner](assets/banner.webp)
+
+# Genomes
+
+An atlas of genomes, collected by Jimmy Huygen: eight classic model
+organisms, plus five carnivorous plants — a group where genome size and
+gene count tell a surprising story. Sizes are haploid (1C) unless stated;
+gene counts are protein-coding genes from the reference annotation and can
+differ between assemblies.
+
+## Model organisms
+
+| Organism | Genome size | Chromosomes | Protein-coding genes | GC | Reference / resource |
+|---|---|---|---|---|---|
+| *Escherichia coli* K-12 MG1655 | 4.64 Mb | 1 circular | ~4,300 | 50.8% | [EcoCyc](https://ecocyc.org/) · [NCBI](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000005845.2/) |
+| *Saccharomyces cerevisiae* (budding yeast) | 12.1 Mb | 16 | ~6,000 | 38.3% | [SGD](https://www.yeastgenome.org/) |
+| *Caenorhabditis elegans* (nematode) | ~100 Mb | 6 (5 autosomes + X) | ~20,000 | 35.4% | [WormBase](https://wormbase.org/) |
+| *Drosophila melanogaster* (fruit fly) | ~180 Mb (euchromatin ~120 Mb) | 4 pairs | ~14,000 | 42% | [FlyBase](https://flybase.org/) |
+| *Arabidopsis thaliana* (thale cress) | ~135 Mb | 5 | ~27,000 | 36% | [TAIR](https://www.arabidopsis.org/) |
+| *Danio rerio* (zebrafish) | ~1.7 Gb | 25 | ~26,000 | 36.7% | [ZFIN](https://zfin.org/) · [Ensembl](https://www.ensembl.org/Danio_rerio) |
+| *Mus musculus* (mouse) | ~2.7 Gb | 20 (19 autosomes + X/Y) | ~22,000 | 42% | [MGI](https://www.informatics.jax.org/) · [Ensembl](https://www.ensembl.org/Mus_musculus) |
+| *Homo sapiens* (human) | ~3.2 Gb | 23 pairs | ~20,000 | 41% | [Ensembl](https://www.ensembl.org/Homo_sapiens) · [NCBI](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/) |
+
+Things worth noticing:
+
+- A human has about the same number of protein-coding genes as a worm
+  (~20,000). Complexity comes from regulation and splicing, not gene count.
+- The zebrafish genome (~1.7 Gb) is more than half the human genome, partly
+  because of the teleost whole-genome duplication.
+- Yeast packs ~6,000 genes into 12 Mb — one gene per ~2 kb, far denser than
+  any animal genome here.
+
+## Carnivorous plants
+
+Carnivory evolved independently several times, and the genomes show it:
+some are compact, others are enormous and repeat-filled. Trap type and
+order differ per lineage.
+
+| Plant | Trap | Genome size | Protein-coding genes | Notes / resource |
+|---|---|---|---|---|
+| *Drosera capensis* (Cape sundew) | Flypaper (sticky tentacles) | ~264 Mb assembly | ~27,600 | First Caryophyllales carnivore sequenced (2016); [NCBI](https://www.ncbi.nlm.nih.gov/datasets/genome/?taxon=4366) |
+| *Cephalotus follicularis* (Albany pitcher plant) | Pitfall pitcher | ~2.1 Gb estimated (1.61 Gb assembly) | 36,503 | 76% LTR retrotransposons; makes both pitcher and flat leaves; [Nature Ecol. Evol. 2017](https://www.nature.com/articles/s41559-016-0059) |
+| *Dionaea muscipula* (Venus flytrap) | Snap trap | ~3.2 Gb | ~21,000 in the 2020 draft (newer chromosome-scale assembly ~38,900) | Tetraploid origin; genome almost as large as the human one; [Curr. Biol. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7308799/) |
+| *Sarracenia purpurea* (purple pitcher plant) | Pitfall pitcher | 3.41 Gb chromosome-scale assembly | 52,067 gene models | Largest carnivorous-plant genome sequenced so far (2026), first from Ericales; [The Plant Genome 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13009706/) |
+| *Darlingtonia californica* (cobra lily) | Pitfall pitcher (hooded) | Draft assembly in GenBank (JAUBWS000000000) | — | Monotypic genus, 2n = 30; sequenced in the 17-carnivorous-plants project; [Biodiversity Genomes 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10662931/) |
+
+Things worth noticing:
+
+- *Sarracenia purpurea* (3.41 Gb) has a **larger genome than a human**, and
+  more than twice as many gene models — the result of ancient
+  whole-genome duplications (paleopolyploidy).
+- The Venus flytrap genome is also human-sized (~3.2 Gb) but repeat-rich:
+  the 2020 draft assembled only ~1.5 Gb of it.
+- *Drosera capensis* shows the opposite strategy: a compact ~264 Mb genome,
+  yet still ~27,600 genes.
+- Digestive-enzyme genes (chitinases, RNase T2, purple acid phosphatases)
+  were repeatedly co-opted from stress/defense genes in each lineage —
+  convergent evolution written in DNA.
+
+## How to use this atlas
+
+- Compare genome size with gene count before assuming "bigger = more
+  complex" — repeat content and ploidy explain most of the differences.
+- For qPCR or primer work, always pull the current reference assembly from
+  NCBI Datasets or Ensembl; the numbers above are orientation values.
+
+---
+
+*Educational summary. Genome sizes and gene counts depend on assembly and
+annotation version; check the linked resource for the current values.*
