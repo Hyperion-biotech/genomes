@@ -42,7 +42,7 @@ order differ per lineage.
 | *Cephalotus follicularis* (Albany pitcher plant) | Pitfall pitcher | ~2.1 Gb estimated (1.61 Gb assembly) | 36,503 | 76% LTR retrotransposons; makes both pitcher and flat leaves; [Nature Ecol. Evol. 2017](https://www.nature.com/articles/s41559-016-0059) |
 | *Dionaea muscipula* (Venus flytrap) | Snap trap | ~3.2 Gb | ~21,000 in the 2020 draft (newer chromosome-scale assembly ~38,900) | Tetraploid origin; genome almost as large as the human one; [Curr. Biol. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7308799/) |
 | *Sarracenia purpurea* (purple pitcher plant) | Pitfall pitcher | 3.41 Gb chromosome-scale assembly | 52,067 gene models | Largest carnivorous-plant genome sequenced so far (2026), first from Ericales; [The Plant Genome 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13009706/) |
-| *Darlingtonia californica* (cobra lily) | Pitfall pitcher (hooded) | Draft assembly in GenBank (JAUBWS000000000) | — | Monotypic genus, 2n = 30; sequenced in the 17-carnivorous-plants project; [Biodiversity Genomes 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10662931/) |
+| *Darlingtonia californica* (cobra lily) | Pitfall pitcher (hooded) | ~404 Mb scaffold assembly ([GCA_032270445.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_032270445.1/)) | No annotation | Monotypic genus, 2n = 30; fragmented short-read draft, scaffold N50 ~5.5 kb; [readable summary](darlingtonia-californica/README.md) |
 
 Things worth noticing:
 
