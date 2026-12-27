@@ -43,6 +43,8 @@ order differ per lineage.
 | *Dionaea muscipula* (Venus flytrap) | Snap trap | ~3.2 Gb | ~21,000 in the 2020 draft (newer chromosome-scale assembly ~38,900) | Tetraploid origin; genome almost as large as the human one; [Curr. Biol. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7308799/) |
 | *Sarracenia purpurea* (purple pitcher plant) | Pitfall pitcher | 3.41 Gb chromosome-scale assembly | 52,067 gene models | Largest carnivorous-plant genome sequenced so far (2026), first from Ericales; [The Plant Genome 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13009706/) |
 | *Darlingtonia californica* (cobra lily) | Pitfall pitcher (hooded) | ~404 Mb scaffold assembly ([GCA_032270445.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_032270445.1/)) | No annotation | Monotypic genus, 2n = 30; fragmented short-read draft, scaffold N50 ~5.5 kb; [readable summary](darlingtonia-californica/README.md) |
+| *Utricularia gibba* (humped bladderwort) | Bladder trap (suction) | ~82 Mb | ~28,500 | One of the smallest plant genomes; first carnivore sequenced (2013); [folder](utricularia-gibba/README.md) |
+| *Drosophyllum lusitanicum* (Portuguese sundew) | Flypaper | ~10.4 Gb (1C, flow cytometry) | — | Largest carnivore genome measured; **not yet sequenced**, transcriptome only; [folder](drosophyllum-lusitanicum/README.md) |
 
 Things worth noticing:
 
@@ -74,7 +76,9 @@ best available sequence:
   [Cephalotus follicularis](cephalotus-follicularis/README.md) ·
   [Dionaea muscipula](dionaea-muscipula/README.md) ·
   [Sarracenia purpurea](sarracenia-purpurea/README.md) ·
-  [Darlingtonia californica](darlingtonia-californica/README.md)
+  [Darlingtonia californica](darlingtonia-californica/README.md) ·
+  [Utricularia gibba](utricularia-gibba/README.md) ·
+  [Drosophyllum lusitanicum](drosophyllum-lusitanicum/README.md)
 
 ## How to use this atlas
 
