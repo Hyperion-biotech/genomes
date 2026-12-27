@@ -57,6 +57,25 @@ Things worth noticing:
   were repeatedly co-opted from stress/defense genes in each lineage —
   convergent evolution written in DNA.
 
+## Folders per genome
+
+Each genome has its own folder with a readable summary and links to the
+best available sequence:
+
+- [Escherichia coli K-12](escherichia-coli-k12/README.md) ·
+  [Saccharomyces cerevisiae](saccharomyces-cerevisiae/README.md) ·
+  [Caenorhabditis elegans](caenorhabditis-elegans/README.md) ·
+  [Drosophila melanogaster](drosophila-melanogaster/README.md) ·
+  [Arabidopsis thaliana](arabidopsis-thaliana/README.md) ·
+  [Danio rerio](danio-rerio/README.md) ·
+  [Mus musculus](mus-musculus/README.md) ·
+  [Homo sapiens](homo-sapiens/README.md)
+- Carnivorous plants: [Drosera capensis](drosera-capensis/README.md) ·
+  [Cephalotus follicularis](cephalotus-follicularis/README.md) ·
+  [Dionaea muscipula](dionaea-muscipula/README.md) ·
+  [Sarracenia purpurea](sarracenia-purpurea/README.md) ·
+  [Darlingtonia californica](darlingtonia-californica/README.md)
+
 ## How to use this atlas
 
 - Compare genome size with gene count before assuming "bigger = more
