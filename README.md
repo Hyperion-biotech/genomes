@@ -59,6 +59,12 @@ Things worth noticing:
   were repeatedly co-opted from stress/defense genes in each lineage —
   convergent evolution written in DNA.
 
+## Record holder
+
+| Plant | Genome size | Note |
+|---|---|---|
+| *Viscum album* (European mistletoe) | **94.26 Gb** | Largest genome ever sequenced and assembled at chromosome scale (Guinness World Records, Dec 2026), >30× human, ~60 m DNA per cell, genes only ~0.03%; [folder](viscum-album/README.md) |
+
 ## Folders per genome
 
 Each genome has its own folder with a readable summary and links to the
@@ -79,6 +85,7 @@ best available sequence:
   [Darlingtonia californica](darlingtonia-californica/README.md) ·
   [Utricularia gibba](utricularia-gibba/README.md) ·
   [Drosophyllum lusitanicum](drosophyllum-lusitanicum/README.md)
+- Record holder: [Viscum album](viscum-album/README.md)
 
 ## How to use this atlas
 
