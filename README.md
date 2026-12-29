@@ -90,9 +90,32 @@ best available sequence:
   [Drosophyllum lusitanicum](drosophyllum-lusitanicum/README.md)
 - Record holders: [Viscum album](viscum-album/README.md) ·
   [Tmesipteris truncata](tmesipteris-truncata/README.md) (future)
-- Special case: [Sierra Mixe corn](sierra-mixe-corn/README.md) — maize
+- Special cases: [Sierra Mixe corn](sierra-mixe-corn/README.md) — maize
   landrace whose aerial-root mucilage hosts nitrogen-fixing bacteria
-  (29–82% of its nitrogen from the air)
+  (29–82% of its nitrogen from the air) ·
+  [Sorghum bicolor](sorghum-bicolor/README.md) — second cereal with the
+  same mucilage trick (~40% of its nitrogen from the air)
+
+## Special cases: two ways to get nitrogen
+
+Most plants take up nitrogen from the soil. Two entries in this atlas
+solve the same problem in opposite ways — and both outsource part of
+the work to microbes.
+
+| | Sierra Mixe corn & sorghum | Carnivorous plants in this atlas |
+|---|---|---|
+| Problem | Nitrogen-depleted soil (Oaxaca, Mexico; sorghum fields) | Nutrient-poor, often acidic or aquatic habitats |
+| Strategy | Farm nitrogen-fixing bacteria | Trap and digest prey |
+| How | Aerial roots secrete a sugar-rich mucilage that houses diazotrophic bacteria; their nitrogenase turns atmospheric N₂ into usable nitrogen | Bladder traps (*Utricularia gibba*), snap traps (*Dionaea muscipula*), pitfall traps (*Sarracenia*, *Darlingtonia*, *Cephalotus*) and sticky traps (*Drosera*) capture prey for nitrogen and phosphorus |
+| Microbes | The mucilage microbiome does the fixing — the interesting DNA is partly in the bacteria, not only in the plant (maize ~2.3 Gb, sorghum ~730 Mb, both 10 chromosomes) | The trap microbiome helps break down prey and scavenge nutrients; *U. gibba* does this with a genome of only ~82 Mb and no true roots |
+| Payoff | Sierra Mixe: 29–82% of nitrogen from the air (5 years of field experiments); sorghum: ~40% | A nitrogen and phosphorus supplement where the soil or water provides almost none |
+
+One farms bacteria in slime, the other hunts. Same shortage, opposite
+answers.
+
+Sources: Van Deynze et al. (2018), *PLOS Biology* 16(8): e2006352 ·
+Venado et al. (2025), *PLOS Biology* 23(3): e3003037 ·
+Ibarra-Laclette et al. (2013), *Nature* 498: 94–98.
 
 ## How to use this atlas
 
