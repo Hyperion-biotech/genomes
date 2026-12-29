@@ -90,6 +90,9 @@ best available sequence:
   [Drosophyllum lusitanicum](drosophyllum-lusitanicum/README.md)
 - Record holders: [Viscum album](viscum-album/README.md) ·
   [Tmesipteris truncata](tmesipteris-truncata/README.md) (future)
+- Special case: [Sierra Mixe corn](sierra-mixe-corn/README.md) — maize
+  landrace whose aerial-root mucilage hosts nitrogen-fixing bacteria
+  (29–82% of its nitrogen from the air)
 
 ## How to use this atlas
 
