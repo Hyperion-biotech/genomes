@@ -2,7 +2,7 @@
 
 # Genomes
 
-An atlas of genomes, collected by Jimmy Huygen: eight classic model
+An atlas of genomes: eight classic model
 organisms, plus five carnivorous plants — a group where genome size and
 gene count tell a surprising story. Sizes are haploid (1C) unless stated;
 gene counts are protein-coding genes from the reference annotation and can
